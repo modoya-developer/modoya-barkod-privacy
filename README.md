@@ -1,0 +1,1 @@
+# modoya-barkod-privacy
